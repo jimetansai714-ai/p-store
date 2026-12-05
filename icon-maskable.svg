@@ -1,0 +1,20 @@
+<svg viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pstore-mask-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="50%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="pstore-mask-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+  <!-- Full-bleed dark slate background for maskable safe-zone compliance -->
+  <rect width="512" height="512" fill="#0f172a" />
+  <!-- Centered badge inside 72% safe zone (~14% padding on all sides) -->
+  <rect x="76" y="76" width="360" height="360" rx="92" fill="url(#pstore-mask-bg)" />
+  <path d="M168 144 C168 136 175 129 183 129 H274 C321 129 359 167 359 214 C359 261 321 299 274 299 H221 V368 C221 376 214 383 206 383 H183 C175 383 168 376 168 368 V144 Z" fill="#ffffff" />
+  <path d="M221 176 H271 C292 176 309 193 309 214 C309 235 292 252 271 252 H221 V176 Z" fill="#0f172a" />
+  <path d="M236 193 L283 214 L236 235 Z" fill="url(#pstore-mask-accent)" />
+</svg>
